@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { computeDisplayDate, setDemoNowRef, useAuth, useClock } from '../context/AuthContext.jsx';
-import logo from '../../../cc8b59e4-95ab-4dc1-8b4f-65befa36499d.webp';
+import logo from '../../../Ehub-logo.webp';
 
 const ROLE_LABELS = {
   STUDENT: 'Sinh viên',
