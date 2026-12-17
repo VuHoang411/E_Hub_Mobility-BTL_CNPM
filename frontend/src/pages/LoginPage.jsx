@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import ErrorBanner from '../components/ErrorBanner.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
-import logo from '../../../cc8b59e4-95ab-4dc1-8b4f-65befa36499d.webp';
+import logo from '../../../Ehub-logo.webp';
 
 export function getDefaultRouteForUser(user) {
   const roles = new Set(user?.roles || []);
