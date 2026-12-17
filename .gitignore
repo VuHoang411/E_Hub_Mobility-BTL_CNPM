@@ -1,0 +1,7 @@
+# Environment secrets
+**/.env
+**/cookies.txt
+
+# Dependencies and generated output
+**/node_modules/
+**/dist/
